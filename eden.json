@@ -351,6 +351,28 @@
       "prueba_dias": 7,
       "cambios": [
         {
+          "version": "2.7.0",
+          "fecha": "2026-12-26",
+          "resumen": "La caja con la cuenta hecha, el código de barras en cada producto, dos pantallas a la vez y la carta con QR para restaurantes.",
+          "resumen_en": "A cash register that does the math, a barcode on every product, two screens at once and a QR menu for restaurants.",
+          "puntos": [
+            "Caja: ponés con cuánto arrancaste, anotás la plata que entra o sale, y al cerrar ves si está justo, sobra o falta",
+            "Código de barras en la ficha del producto; si pasás uno que Nexus no conoce, lo cargás ahí mismo y entra a la venta",
+            "Facturación más clara: armás el comprobante y ves el papel tal cual sale",
+            "Dividir la pantalla en 2 y, en el plan Pro, abrir otra ventana para un segundo monitor",
+            "Gastronomía: carta digital con QR y mesa conectada (el cliente llama al mozo y pide la cuenta desde su celular)",
+            "Si cambiás de computadora, la licencia la pasás vos, con el mail de tu compra y el número del comprobante"
+          ],
+          "puntos_en": [
+            "Register: enter your opening cash, note money in and out, and at closing see if it matches, is over or is short",
+            "A barcode on each product; scan one Nexus does not know and add it right there, straight into the sale",
+            "Clearer invoicing: build the document and see the paper exactly as it prints",
+            "Split the screen in 2 and, on the Pro plan, open another window for a second monitor",
+            "Restaurants: a digital QR menu and connected tables (guests call the waiter and ask for the bill from their phone)",
+            "If you change computers, you move the license yourself, with your purchase email and receipt number"
+          ]
+        },
+        {
           "version": "2.6.0",
           "fecha": "2026-11-26",
           "resumen": "Planes para cada tipo de negocio y los sistemas nuevos: la plata y el contador, combos y recetas, reparto, mesas y cocina, habitaciones y el tablero de la cadena.",
