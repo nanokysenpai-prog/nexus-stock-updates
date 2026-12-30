@@ -6,6 +6,22 @@
     "yml": "https://github.com/nanokysenpai-prog/nexus-stock-updates/releases/download/eden/eden.yml",
     "cambios": [
       {
+        "version": "1.2.8",
+        "fecha": "2026-12-30",
+        "resumen": "Llega Mantelia, y cada plan abre su propio pago.",
+        "resumen_en": "Mantelia arrives, and each plan opens its own checkout.",
+        "puntos": [
+          "Mantelia, para restaurantes, bares y hoteles: instalarla, probarla y comprarla desde Edén",
+          "El botón de cada plan abre el pago de ese plan",
+          "Los planes anuales muestran el precio fundador mientras queden lugares"
+        ],
+        "puntos_en": [
+          "Mantelia, for restaurants, bars and hotels: install it, try it and buy it from Edén",
+          "Each plan’s button opens the checkout for that plan",
+          "Yearly plans show the founder price while places last"
+        ]
+      },
+      {
         "version": "1.2.7",
         "fecha": "2026-11-07",
         "resumen": "Los planes muestran el precio que te corresponde a vos.",
@@ -257,7 +273,8 @@
             "Several connected registers and branches",
             "Your team on their phones",
             "Online and PDF catalog"
-          ]
+          ],
+          "destacado": true
         },
         {
           "id": "negocio",
@@ -350,6 +367,22 @@
       },
       "prueba_dias": 7,
       "cambios": [
+        {
+          "version": "2.8.0",
+          "fecha": "2026-12-30",
+          "resumen": "Pagás y se activa solo: ya no hay que copiar ningún código.",
+          "resumen_en": "Pay and it activates on its own: no more codes to copy.",
+          "puntos": [
+            "Elegís el plan, pagás y Nexus se activa solo, aunque cierres la página",
+            "Si cambiás de plan, los días que ya pagaste pasan al plan nuevo según su precio",
+            "Los productos y platos que no llevan stock dejan de salir en «hay que reponer»"
+          ],
+          "puntos_en": [
+            "Pick a plan, pay and Nexus activates on its own, even if you close the page",
+            "If you change plans, the days you already paid move to the new plan based on its price",
+            "Products and dishes that do not track stock no longer show up as “restock”"
+          ]
+        },
         {
           "version": "2.7.0",
           "fecha": "2026-12-26",
@@ -657,8 +690,8 @@
         {
           "p": "¿Cómo pago y cómo lo activo?",
           "p_en": "How do I pay and activate it?",
-          "r": "Pagás con PayPal o tarjeta desde cualquier país, o en pesos con Mercado Pago al dólar oficial del día. Apenas se aprueba el pago ves en pantalla el código de tu licencia, que pegás en Nexus Stock → Activar.",
-          "r_en": "Pay with PayPal or card from any country, or in Argentine pesos with Mercado Pago. As soon as the payment is approved you see your license code on screen; paste it in Nexus Stock → Activate."
+          "r": "Pagás con PayPal o tarjeta desde cualquier país, o en pesos con Mercado Pago al dólar oficial del día. Si comprás desde el programa o desde Edén, se activa solo. Si compraste en la web, abrís Nexus Stock y tocás «Ya pagué en la web».",
+          "r_en": "Pay with PayPal or card from any country, or in Argentine pesos with Mercado Pago at the official rate. If you buy from the program or from Edén, it activates on its own. If you bought on the website, open Nexus Stock and tap “I already paid on the website”."
         },
         {
           "p": "¿Puedo cancelar?",
@@ -849,7 +882,308 @@
           "nota": "Resumen de lo que nos contó un cliente.",
           "nota_en": "Summary of what a customer told us."
         }
-      ]
+      ],
+      "planInicial": "basico-anual"
+    },
+    {
+      "id": "mantelia",
+      "nombre": "Mantelia",
+      "tipo": "windows",
+      "estado": "disponible",
+      "color": "#d9a441",
+      "color2": "#8c2f39",
+      "logo": "https://mantelia.app/a/icon.svg",
+      "resumen": "El salón, la cocina, la caja y el hotel en una sola pantalla.",
+      "resumen_en": "The floor, the kitchen, the till and the hotel on one screen.",
+      "descripcion": "Para restaurantes, bares y hoteles. Lo que pasa en una mesa lo ve el encargado en su pantalla, el mozo en su celular y la cocina en la suya. Hace la factura de ARCA, calcula cuánto te deja cada plato y recibe pedidos por QR. Funciona sin internet.",
+      "descripcion_en": "For restaurants, bars and hotels. What happens at a table shows up on the manager’s screen, the waiter’s phone and the kitchen’s display. It issues ARCA invoices, works out what each dish leaves you and takes orders by QR. It works offline.",
+      "puntos": [
+        "Mesas, comandas y caja en un solo lugar",
+        "Factura de ARCA desde la misma mesa",
+        "Recetas y costo de cada plato",
+        "Carta y pedidos con el QR de la mesa"
+      ],
+      "puntos_en": [
+        "Tables, kitchen tickets and till in one place",
+        "ARCA invoice from the table itself",
+        "Recipes and the cost of each dish",
+        "Menu and orders from the table’s QR"
+      ],
+      "funciones": [
+        {
+          "titulo": "Tu salón, dibujado",
+          "titulo_en": "Your floor, drawn",
+          "texto": "Agregás las mesas, las arrastrás a su lugar y elegís la forma. Terraza, primer piso y salón de eventos, cada uno en su planta.",
+          "texto_en": "Add tables, drag them into place and pick their shape. Terrace, first floor and events room, each on its own floor plan."
+        },
+        {
+          "titulo": "La cocina, en orden",
+          "titulo_en": "The kitchen, in order",
+          "texto": "Los platos de una mesa salen juntos: el que más tarda arranca primero. Lo atrasado se pone en rojo.",
+          "texto_en": "A table’s dishes come out together: the slowest one starts first. Whatever is late turns red."
+        },
+        {
+          "titulo": "La caja",
+          "titulo_en": "The till",
+          "texto": "Cobrás todo junto, en partes o por plato. La propina queda anotada para el mozo que atendió.",
+          "texto_en": "Charge it all at once, split it or by dish. The tip is logged for the waiter who served."
+        },
+        {
+          "titulo": "Factura de ARCA",
+          "titulo_en": "ARCA invoice",
+          "texto": "Facturas A, B y C con su CAE, y la nota de crédito si la anulás. Cargás una vez tu CUIT, tu punto de venta y tu certificado. Para México hace CFDI.",
+          "texto_en": "A, B and C invoices with their CAE, and the credit note if you void one. You load your CUIT, point of sale and certificate once. For Mexico it issues CFDI."
+        },
+        {
+          "titulo": "Cuánto te deja cada plato",
+          "titulo_en": "What each dish leaves you",
+          "texto": "Anotás lo que lleva y a cuánto lo comprás. Si sube un ingrediente, cambia el costo de todos los platos que lo usan.",
+          "texto_en": "Note what goes in it and what you pay. If an ingredient goes up, the cost of every dish that uses it changes."
+        },
+        {
+          "titulo": "Pedidos con QR",
+          "titulo_en": "QR orders",
+          "texto": "El cliente mira la carta y manda el pedido desde su celular, sin instalar nada. Vos elegís si lo confirma el mozo, si va directo a la cocina o si la carta es solo para mirar.",
+          "texto_en": "Guests read the menu and order from their phone, with nothing to install. You choose whether the waiter confirms, it goes straight to the kitchen or the menu is just to read."
+        },
+        {
+          "titulo": "El Maître",
+          "titulo_en": "The Maître",
+          "texto": "Avisa qué hacer ahora: qué mesa se libera, qué plato se atrasó, quién está por llegar. Viene en Restaurante o bar y en Hotel.",
+          "texto_en": "Tells you what to do now: which table frees up, which dish is late, who is about to arrive. Included in Restaurant or bar and in Hotel."
+        },
+        {
+          "titulo": "Reservas y lista de espera",
+          "titulo_en": "Bookings and waiting list",
+          "texto": "Ves la noche entera y te avisa si dos reservas se pisan. La lista de espera avisa cuando se libera una mesa que les sirve.",
+          "texto_en": "See the whole night, with a warning if two bookings clash. The waiting list tells you when a suitable table frees up."
+        },
+        {
+          "titulo": "Hotel",
+          "titulo_en": "Hotel",
+          "texto": "Calendario de habitaciones, limpieza por orden de urgencia y pedidos del huésped con el QR de su habitación. La cena se carga a la habitación.",
+          "texto_en": "Room calendar, housekeeping by urgency and guest requests from the room’s QR. Dinner is charged to the room."
+        }
+      ],
+      "capturas": [
+        {
+          "img": "https://mantelia.app/a/p/salon-plano.webp",
+          "texto": "El salón: cada mesa, con lo que está pasando",
+          "texto_en": "The floor: every table and what is happening"
+        },
+        {
+          "img": "https://mantelia.app/a/p/mesa.webp",
+          "texto": "Una mesa: lo que pidieron y cuánto va",
+          "texto_en": "A table: what they ordered and the running total"
+        },
+        {
+          "img": "https://mantelia.app/a/p/cocina.webp",
+          "texto": "La cocina, con el orden en que sale cada plato",
+          "texto_en": "The kitchen, with the order each dish comes out"
+        },
+        {
+          "img": "https://mantelia.app/a/p/cobrar.webp",
+          "texto": "Cobrar: todo junto, en partes o por plato",
+          "texto_en": "Charging: all at once, split or by dish"
+        },
+        {
+          "img": "https://mantelia.app/a/p/factura.webp",
+          "texto": "La factura de ARCA, desde la mesa",
+          "texto_en": "The ARCA invoice, from the table"
+        },
+        {
+          "img": "https://mantelia.app/a/p/costo.webp",
+          "texto": "Cuánto cuesta y cuánto deja cada plato",
+          "texto_en": "What each dish costs and leaves you"
+        },
+        {
+          "img": "https://mantelia.app/a/p/reservas.webp",
+          "texto": "Las reservas de la noche",
+          "texto_en": "Tonight’s bookings"
+        },
+        {
+          "img": "https://mantelia.app/a/p/hotel.webp",
+          "texto": "El hotel: quién está, quién llega y qué falta limpiar",
+          "texto_en": "The hotel: who is in, who arrives and what needs cleaning"
+        }
+      ],
+      "capturas_nota": "Capturas con datos de demostración.",
+      "capturas_nota_en": "Screenshots with demo data.",
+      "planes": [
+        {
+          "id": "salon",
+          "nombre": "Local chico",
+          "para": "Para un local de hasta 12 mesas.",
+          "para_en": "For a place with up to 12 tables.",
+          "incluye": [
+            "3 celulares de mozos a la vez y una pantalla de cocina",
+            "La caja y la factura de ARCA",
+            "Recetas y costo de cada plato",
+            "Carta y pedidos con QR"
+          ],
+          "incluye_en": [
+            "3 waiter phones at a time and one kitchen screen",
+            "The till and the ARCA invoice",
+            "Recipes and the cost of each dish",
+            "Menu and orders by QR"
+          ]
+        },
+        {
+          "id": "gastronomia",
+          "nombre": "Restaurante o bar",
+          "destacado": true,
+          "para": "Sin tope de mesas ni de mozos.",
+          "para_en": "No limit on tables or waiters.",
+          "incluye": [
+            "Todo lo de Local chico, sin tope",
+            "El Maître y el reparto automático de mesas",
+            "Lista de espera y ficha de cada cliente",
+            "Nexus Stock incluido"
+          ],
+          "incluye_en": [
+            "Everything in the small plan, with no limits",
+            "The Maître and automatic table assignment",
+            "Waiting list and a file for each guest",
+            "Nexus Stock included"
+          ]
+        },
+        {
+          "id": "hoteleria",
+          "nombre": "Hotel",
+          "para": "Con o sin restaurante.",
+          "para_en": "With or without a restaurant.",
+          "incluye": [
+            "Todo lo de Restaurante o bar",
+            "Habitaciones, reservas y huéspedes",
+            "Limpieza, piso por piso",
+            "Pedidos del huésped con el QR de su habitación"
+          ],
+          "incluye_en": [
+            "Everything in Restaurant or bar",
+            "Rooms, bookings and guests",
+            "Housekeeping, floor by floor",
+            "Guest requests from the room’s QR"
+          ]
+        }
+      ],
+      "planInicial": "gastronomia-anual",
+      "precios": {
+        "salon-mensual": 39,
+        "salon-anual": 390,
+        "gastronomia-mensual": 89,
+        "gastronomia-anual": 890,
+        "hoteleria-mensual": 149,
+        "hoteleria-anual": 1490
+      },
+      "precio": "Desde USD 39 por mes · 14 días de prueba",
+      "precio_en": "From USD 39 a month · 14-day trial",
+      "prueba_dias": 14,
+      "cambios": [
+        {
+          "version": "1.1.1",
+          "fecha": "2026-12-30",
+          "resumen": "Un plan para locales chicos, y al pagar se activa sola.",
+          "resumen_en": "A plan for small places, and it activates on its own when you pay.",
+          "puntos": [
+            "Local chico: un plan para locales de hasta 12 mesas",
+            "Pagás y se activa sola, sin copiar ningún código",
+            "Un plato sin stock cargado ya no queda agotado al venderlo una vez"
+          ],
+          "puntos_en": [
+            "Small place: a plan for up to 12 tables",
+            "Pay and it activates on its own, with no code to copy",
+            "A dish with no stock loaded no longer shows as sold out after one sale"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "fecha": "2026-12-26",
+          "resumen": "Cuánto te deja cada plato y los extras del hotel.",
+          "resumen_en": "What each dish leaves you, and hotel extras.",
+          "puntos": [
+            "Recetas con el costo de cada plato",
+            "Minibar, lavandería y cochera, cargados a la habitación"
+          ],
+          "puntos_en": [
+            "Recipes with the cost of each dish",
+            "Minibar, laundry and parking, charged to the room"
+          ]
+        }
+      ],
+      "requisitos": [
+        {
+          "k": "Sistema",
+          "k_en": "System",
+          "v": "Windows 10 u 11, de 64 bits",
+          "v_en": "Windows 10 or 11, 64-bit"
+        },
+        {
+          "k": "Internet",
+          "k_en": "Internet",
+          "v": "No hace falta para trabajar. Se usa para la factura de ARCA, la inteligencia artificial y las actualizaciones.",
+          "v_en": "Not needed to work. Used for ARCA invoices, artificial intelligence and updates."
+        },
+        {
+          "k": "Celulares",
+          "k_en": "Phones",
+          "v": "Los mozos usan el navegador del celular, por el wifi del local. No se instala nada.",
+          "v_en": "Waiters use their phone’s browser over the local wifi. Nothing to install."
+        },
+        {
+          "k": "Cocina",
+          "k_en": "Kitchen",
+          "v": "Una tablet o un celular viejo, o comandas en papel",
+          "v_en": "A tablet or an old phone, or paper tickets"
+        },
+        {
+          "k": "Licencia",
+          "k_en": "License",
+          "v": "Por mes o por año, para 1 computadora. Los celulares no se pagan aparte.",
+          "v_en": "Monthly or yearly, for 1 computer. Phones are not charged separately."
+        },
+        {
+          "k": "Tus datos",
+          "k_en": "Your data",
+          "v": "Quedan en tu PC",
+          "v_en": "Stay on your PC"
+        }
+      ],
+      "preguntas": [
+        {
+          "p": "¿Hace factura de ARCA?",
+          "p_en": "Does it issue ARCA invoices?",
+          "r": "Sí. Hace facturas A, B y C y notas de crédito, con su CAE y su QR. La primera vez cargás tu CUIT, tu punto de venta y tu certificado de ARCA.",
+          "r_en": "Yes. It issues A, B and C invoices and credit notes, with their CAE and QR. The first time you load your CUIT, point of sale and ARCA certificate."
+        },
+        {
+          "p": "¿Anda sin internet?",
+          "p_en": "Does it work offline?",
+          "r": "Sí. El salón, la cocina, la caja y el hotel están en la computadora del local, y los celulares siguen por wifi. La factura de ARCA y la inteligencia artificial necesitan conexión.",
+          "r_en": "Yes. The floor, kitchen, till and hotel live on the local computer, and phones keep working over wifi. ARCA invoices and artificial intelligence need a connection."
+        },
+        {
+          "p": "¿Cobra con tarjeta?",
+          "p_en": "Does it take cards?",
+          "r": "La tarjeta la pasás por tu posnet, como siempre. En Mantelia queda anotado cómo pagó cada uno.",
+          "r_en": "You run the card through your own terminal, as always. Mantelia logs how each person paid."
+        },
+        {
+          "p": "¿Cómo pago y cómo se activa?",
+          "p_en": "How do I pay and activate it?",
+          "r": "Pagás con PayPal o tarjeta desde cualquier país, o en pesos con Mercado Pago. Es un pago único por el período que elijas. Si comprás desde el programa, se activa solo; si compraste en la web, abrís Mantelia y tocás «Ya pagué en la web».",
+          "r_en": "Pay with PayPal or card from any country, or in Argentine pesos with Mercado Pago. It is a single payment for the period you choose. If you buy from the program it activates on its own; if you bought on the website, open Mantelia and tap “I already paid on the website”."
+        }
+      ],
+      "yml": "https://github.com/nanokysenpai-prog/nexus-stock-updates/releases/download/mantelia/latest.yml",
+      "detectar": "Mantelia",
+      "idPc": "Mantelia",
+      "claves": "^(NXM|NXA|NEX)-[A-Za-z0-9._-]+$",
+      "canjearDesde": "1.1.1",
+      "imagen": "https://mantelia.app/a/p/salon.webp",
+      "comprar": "https://nexus-stock-cloud.santiago-alia777.workers.dev/v1/pay?prod=mantelia",
+      "sitio": "https://mantelia.app",
+      "para": "Restaurantes, bares, cafeterías, cervecerías, pizzerías, hoteles, hosterías y posadas.",
+      "para_en": "Restaurants, bars, cafés, breweries, pizzerias, hotels, inns and guesthouses."
     },
     {
       "id": "nexus-builder",
@@ -1003,6 +1337,14 @@
   ],
   "novedades": [
     {
+      "fecha": "2026-12-30",
+      "producto": "mantelia",
+      "titulo": "Mantelia ya está en Edén",
+      "titulo_en": "Mantelia is now in Edén",
+      "texto": "El programa para restaurantes, bares y hoteles se instala, se prueba 14 días y se compra desde acá.",
+      "texto_en": "The program for restaurants, bars and hotels can be installed, tried for 14 days and bought from here."
+    },
+    {
       "fecha": "2026-10-28",
       "producto": "nexus-stock",
       "titulo": "Nexus Stock 2.3.2: entiende cualquier Excel",
@@ -1036,6 +1378,17 @@
     }
   ],
   "banners": [
+    {
+      "producto": "mantelia",
+      "img": "https://mantelia.app/a/p/salon-noche.webp",
+      "accion": "detalle",
+      "titulo": "¿Tenés un restaurante, un bar o un hotel?",
+      "titulo_en": "Do you run a restaurant, a bar or a hotel?",
+      "texto": "Mantelia junta el salón, la cocina y la caja, y hace la factura de ARCA desde la mesa. Probala 14 días.",
+      "texto_en": "Mantelia brings together the floor, the kitchen and the till, and issues the ARCA invoice from the table. Try it for 14 days.",
+      "boton": "Ver Mantelia",
+      "boton_en": "See Mantelia"
+    },
     {
       "producto": "nexus-stock",
       "img": "img/ns/pos-5-ok.webp",
